@@ -13,3 +13,7 @@ Esta pagina concentra as referencias de instalacao tecnica do modulo `multi-tena
 ## Procedimento
 
 A instalacao deste modulo deve seguir o fluxo do projeto pai `api-community`. Quando houver requisito especifico deste modulo, documente aqui e mantenha o README apenas com o link para esta pagina.
+
+## Instalação de tenants
+
+Fila, permissões do registro e degradação: [tenant:install:pending](Tenant-Install-Pending).

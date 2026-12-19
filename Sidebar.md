@@ -1,6 +1,7 @@
 * [Home](Home)
 * [Api-Home](https://github.com/ControleOnline/api-community/wiki)
 * [Wiki complementar](https://github.com/ControleOnline/app-community/wiki)
+* [tenant:install:pending](Tenant-Install-Pending)
 * [Template de submódulo](Template-Home-Submodulo)
 * [Documentação para clientes](https://ajuda.controleonline.com/)
 * [README](README)
